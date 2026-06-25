@@ -1,0 +1,67 @@
+*{margin: 0; padding: 0;}
+.contenedor{
+    width: 400px;
+    height: 700px;
+    border:1px  solid white;
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    background-image: url(../IMG/PAISAJE.jpg);
+    animation: contenedor 4s 1 forwards;
+}
+.NOMBRE{
+    fill: blueviolet;
+    stroke: black;
+    stroke-width: 50px;
+    stroke-dasharray: 0%;
+    animation: NOMBRE 3s infinite alternate;
+
+}
+.PLANTA{
+    width: 400px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    animation: PLANTA 5s 1 forwards;
+}
+.titulo{
+    width: 150%;
+    height: 150%;
+
+    position: absolute;
+    top: 150px;
+    left: -60px;
+
+    display: flex;  
+    align-items: center;
+
+    z-index: 3;
+}
+@keyframes NOMBRE {
+    from{
+        stroke-width: 0px;
+        stroke-dasharray: 150%;
+    }
+    to{
+        stroke-width: 100px;
+        stroke-dasharray: 150;
+    }
+}
+@keyframes PLANTA {
+    from{
+        scale:100%;
+    }
+    to{
+        width: 200%;
+    }
+}
+@keyframes contenedor {
+    from{
+        scale: 100%;
+    }
+    to{
+        scale:120%
+    }
+}

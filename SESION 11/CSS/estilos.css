@@ -33,6 +33,17 @@ body{
     position: absolute;
     top: 100px;
     left: -100px;
+    animation: MUJER 1s 1 forwards;
+}
+@keyframes mujer {
+    from{
+        scale: 100%
+
+    }
+    to{
+        scale: 180%
+
+    }
 }
 
 .franja2{
